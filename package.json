@@ -1,0 +1,11 @@
+{
+  "name": "valentine-hello-world",
+  "version": "1.0.0",
+  "description": "A Valentine's Day themed Hello World page",
+  "scripts": {
+    "start": "npx serve -s . -l $PORT"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
